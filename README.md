@@ -36,9 +36,9 @@ Sou fundador do Grupo Maia e trabalho com outros fundadores e lideranças em est
 
 ## Stacks de código
 
-<img src="assets/stack-tecnologias.svg" alt="Gráfico dos 102 repositórios. Linguagens principais: TypeScript 79, JavaScript 5, C++ 4, Python 3, Kotlin 1, HTML 1 e CSS 1. Stacks adicionais: Go 2, Rust 3 e Solidity 2." width="100%" />
+<img src="assets/stack-cards.svg" alt="Cards responsivos com os logotipos oficiais das linguagens e as contagens nos 102 repositórios." width="100%" />
 
-Base de 102 repositórios da conta, incluindo os privados, sem exibir seus nomes ou detalhes. Go, Rust e Solidity aparecem em busca do código e entram como stacks adicionais. Um projeto pode usar várias linguagens, por isso os percentuais não somam 100%.
+Base de 102 repositórios da conta, incluindo os privados. Go, Rust e Solidity foram identificadas em busca de código. Um repositório pode aparecer em mais de uma stack.
 
 ## Projetos e ferramentas
 
