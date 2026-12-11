@@ -59,7 +59,7 @@ Conheça empresas e projetos, seus problemas, teses e soluções.
 > Alan Kay: “The best way to predict the future is to invent it.”  
 > [Contexto da citação](https://en.wikiquote.org/wiki/Alan_Kay)
 
-> “Technology is at its best when it brings people together.” — Matt Mullenweg  
+> Matt Mullenweg: “Technology is at its best when it brings people together.”  
 > [Texto original](https://ma.tt/2020/05/celebrate-seventeen/)
 
 ## Contato
