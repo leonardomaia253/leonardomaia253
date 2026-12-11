@@ -38,7 +38,6 @@ Sou fundador do Grupo Maia e trabalho com outros fundadores e lideranças em est
 
 <img src="assets/stack-cards.svg" alt="Cards responsivos com os logotipos das linguagens e as contagens nos 102 repositórios." width="100%" />
 
-Base de 102 repositórios da conta, incluindo os privados. Go, Rust e Solidity foram identificadas em busca de código. Um repositório pode aparecer em mais de uma stack.
 
 ## Projetos e ferramentas
 
