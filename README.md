@@ -36,9 +36,9 @@ Sou fundador do Grupo Maia e trabalho com outros fundadores e lideranças em est
 
 ## Stacks de código
 
-<img src="assets/stack-tecnologias.svg" alt="Gráfico de stacks dos repositórios públicos: JavaScript 37,4%, Python 25,7%, TypeScript 21,4%, CSS 12,2%, HTML 2,3%, Dockerfile 0,9% e Shell 0,2%" width="100%" />
+<img src="assets/stack-tecnologias.svg" alt="Gráfico da linguagem principal nos 102 repositórios: TypeScript 77,5%, sem linguagem detectada 7,8%, JavaScript 4,9%, C++ 3,9%, Python 2,9%, Kotlin 1%, HTML 1% e CSS 1%" width="100%" />
 
-Percentuais calculados sobre os bytes de código identificados pelo GitHub Linguist nos repositórios públicos com código: [keoto](https://github.com/leonardomaia253/keoto) e [fundraising](https://github.com/leonardomaia253/fundraising).
+Percentuais calculados pela linguagem principal indicada pelo GitHub em todos os 102 repositórios da conta. A contagem inclui repositórios privados e os que não têm linguagem detectada, sem exibir nomes ou detalhes dos projetos privados.
 
 ## Projetos e ferramentas
 
