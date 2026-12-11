@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/leonardo-maia-avatar.jpg" width="160" alt="Avatar LM de Leonardo Maia" />
+
 # Leonardo Maia
 
 **Empreendedor · desenvolvedor de produtos digitais · fundador na Volup**
@@ -15,7 +17,7 @@ Construo produtos digitais que conectam **IA aplicada, finanças e automação**
 
 <div align="center">
 
-![Apresentação animada](https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=22C55E&center=true&vCenter=true&width=720&lines=Produtos+digitais+com+prop%C3%B3sito;IA+aplicada+%C2%B7+finan%C3%A7as+%C2%B7+automa%C3%A7%C3%A3o;Ideias+que+viram+ferramentas+em+uso)
+![Letreiro animado](https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1400&color=22C55E&center=true&vCenter=true&width=760&lines=Produtos+digitais+com+prop%C3%B3sito;IA+aplicada+%C2%B7+finan%C3%A7as+%C2%B7+automa%C3%A7%C3%A3o;Da+ideia+ao+produto+em+uso)
 
 </div>
 
@@ -23,21 +25,9 @@ Construo produtos digitais que conectam **IA aplicada, finanças e automação**
 
 ## Meu foco
 
-Distribuição editorial dos temas que aparecem nos meus projetos públicos documentados. Os percentuais representam prioridade de foco, não horas trabalhadas, volume de código ou proficiência medida.
+<img src="assets/foco-projetos.svg" alt="Gráfico de foco: ferramentas financeiras 40%, IA aplicada e agentes 30%, pesquisa de mercado 20%, engenharia e automação 10%" width="100%" />
 
-```text
-Produtos e ferramentas financeiras  ██████████████████████████████  40%
-IA aplicada e agentes                ██████████████████████         30%
-Pesquisa e inteligência de mercado   ███████████████                20%
-Engenharia e automação               ████████                       10%
-```
-
-| Área | Foco |
-|---|---:|
-| Produtos e ferramentas financeiras | 40% |
-| IA aplicada e agentes | 30% |
-| Pesquisa e inteligência de mercado | 20% |
-| Engenharia e automação | 10% |
+Os percentuais são uma **distribuição editorial dos temas dos projetos públicos documentados**. Não representam horas trabalhadas, volume de código ou proficiência medida.
 
 ## Projetos em destaque
 
