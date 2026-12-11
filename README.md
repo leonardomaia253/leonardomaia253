@@ -34,11 +34,11 @@ Sou fundador do Grupo Maia e trabalho com outros fundadores e lideranças em est
 | **Operação** | Transformo rotinas manuais e gargalos em processos, software e automação. |
 | **Escala** | Acompanho margem, tempo de ciclo e capacidade para crescer sem quebrar a operação. |
 
-## Frentes de atuação
+## Stacks de código
 
-<img src="assets/foco-projetos.svg" alt="Distribuição editorial do foco: estratégia de produto e negócio 30%, software, dados e automação 30%, desenho operacional 25%, escala, margem e crescimento 15%" width="100%" />
+<img src="assets/stack-tecnologias.svg" alt="Gráfico de stacks dos repositórios públicos: JavaScript 37,4%, Python 25,7%, TypeScript 21,4%, CSS 12,2%, HTML 2,3%, Dockerfile 0,9% e Shell 0,2%" width="100%" />
 
-Os percentuais são uma **distribuição editorial das frentes de atuação**, não métricas de código, horas ou proficiência em stacks.
+Percentuais calculados sobre os bytes de código identificados pelo GitHub Linguist nos repositórios públicos com código: [keoto](https://github.com/leonardomaia253/keoto) e [fundraising](https://github.com/leonardomaia253/fundraising).
 
 ## Projetos e ferramentas
 
