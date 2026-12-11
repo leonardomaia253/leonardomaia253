@@ -36,9 +36,9 @@ Sou fundador do Grupo Maia e trabalho com outros fundadores e lideranças em est
 
 ## Stacks de código
 
-<img src="assets/stack-tecnologias.svg" alt="Gráfico da linguagem principal nos 102 repositórios: TypeScript 77,5%, sem linguagem detectada 7,8%, JavaScript 4,9%, C++ 3,9%, Python 2,9%, Kotlin 1%, HTML 1% e CSS 1%" width="100%" />
+<img src="assets/stack-tecnologias.svg" alt="Gráfico dos 102 repositórios. Linguagens principais: TypeScript 79, JavaScript 5, C++ 4, Python 3, Kotlin 1, HTML 1 e CSS 1. Stacks adicionais: Go 2, Rust 3 e Solidity 2." width="100%" />
 
-Percentuais calculados pela linguagem principal indicada pelo GitHub em todos os 102 repositórios da conta. A contagem inclui repositórios privados e os que não têm linguagem detectada, sem exibir nomes ou detalhes dos projetos privados.
+Base de 102 repositórios da conta, incluindo os privados, sem exibir seus nomes ou detalhes. Go, Rust e Solidity aparecem em busca do código e entram como stacks adicionais. Um projeto pode usar várias linguagens, por isso os percentuais não somam 100%.
 
 ## Projetos e ferramentas
 
