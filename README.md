@@ -35,6 +35,8 @@ IA aplicada · automação · produtos digitais · ferramentas para desenvolvedo
 
 - GitHub: [@leonardomaia253](https://github.com/leonardomaia253)
 - Volup: [volup.com.br](https://volup.com.br)
+- Volup AI: [volupai.com](https://volupai.com)
+- Site pessoal: [leonardomaia.me](https://leonardomaia.me)
 
 ---
 
