@@ -23,7 +23,7 @@ Transformo decisões de negócio em produto e operação.
 
 ## Sobre
 
-Sou fundador do Grupo Maia e trabalho com outros fundadores e lideranças em estratégia, software, automação e operação — da decisão à implementação. Meu portfólio reúne empresas em funcionamento e projetos em desenvolvimento em diferentes frentes de mercado.
+Sou fundador do Grupo Maia e trabalho com outros fundadores e lideranças em estratégia, software, automação e operação, da decisão à implementação. Meu portfólio reúne empresas em funcionamento e projetos em desenvolvimento em diferentes frentes de mercado.
 
 ## Como levo uma decisão à operação
 
@@ -56,7 +56,7 @@ Conheça empresas e projetos, seus problemas, teses e soluções.
 
 ## Ideias que inspiram
 
-> “The best way to predict the future is to invent it.” — Alan Kay  
+> Alan Kay: “The best way to predict the future is to invent it.”  
 > [Contexto da citação](https://en.wikiquote.org/wiki/Alan_Kay)
 
 > “Technology is at its best when it brings people together.” — Matt Mullenweg  
