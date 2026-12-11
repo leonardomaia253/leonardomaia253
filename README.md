@@ -1,43 +1,59 @@
 <div align="center">
 
-# Leonardo Maia
+# MInvest Tools
 
-**Empreendedor e desenvolvedor de produtos digitais**
+**Ferramentas financeiras gratuitas para Claude Code e Codex**
 
-Construo produtos e ferramentas com foco em IA, automação e finanças.
+Ferramentas de apoio à decisão financeira e pesquisa exploratória com fontes citadas, acessíveis por plugins e MCP.
 
-[![MInvest Tools](https://img.shields.io/badge/MInvest-Tools-0f766e?style=for-the-badge)](https://github.com/leonardomaia253/ferramentas)
-[![Skills abertas](https://img.shields.io/badge/Skills-abertas-2563eb?style=for-the-badge)](https://github.com/leonardomaia253/skills)
+[![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin-0f766e?style=for-the-badge)](#claude-code)
+[![Codex](https://img.shields.io/badge/Codex-plugin-2563eb?style=for-the-badge)](#codex)
+[![MCP](https://img.shields.io/badge/MCP-disponível-7c3aed?style=for-the-badge)](#mcp)
 
 </div>
 
 ---
 
-## Sobre mim
+## O que é
 
-Sou Leonardo Maia, fundador e desenvolvedor na Volup. Trabalho na criação de produtos digitais e soluções de software, explorando IA aplicada, automação e ferramentas para apoiar decisões financeiras.
+MInvest Ferramentas Gratuitas oferece ferramentas para decisões financeiras e pesquisa exploratória de mercado. Este repositório contém a distribuição pública do plugin gratuito; a plataforma MInvest completa é mantida separadamente.
 
-## Projetos em destaque
+**Versão atual do plugin:** 1.8.83
 
-### [MInvest Tools](https://github.com/leonardomaia253/ferramentas)
+## Instalação
 
-Ferramentas gratuitas de apoio a decisões financeiras e pesquisa exploratória com fontes citadas. Disponível como plugin para Claude Code e Codex, além de acesso via MCP.
+### Claude Code
 
-### [Skills abertas](https://github.com/leonardomaia253/skills)
+```sh
+claude plugin marketplace add leonardomaia253/ferramentas
+claude plugin install minvest-ferramentas-gratuitas@minvest-ferramentas
+```
 
-Coleção de skills e checklists práticos de engenharia para frontend, backend, bancos de dados e DevOps, pensada para desenvolvedores e agentes de IA.
+### Codex CLI
 
-## Temas de trabalho
+```sh
+codex plugin marketplace add https://github.com/leonardomaia253/ferramentas.git --sparse .agents/plugins
+codex plugin marketplace list
+```
 
-IA aplicada · automação · produtos digitais · ferramentas para desenvolvedores · finanças
+No Codex desktop, procure por **MInvest Ferramentas Gratuitas** no diretório de plugins.
 
-## Contato
+## Usar via MCP
 
-- GitHub: [@leonardomaia253](https://github.com/leonardomaia253)
-- Volup: [volup.com.br](https://volup.com.br)
-- Volup AI: [volupai.com](https://volupai.com)
-- Site pessoal: [leonardomaia.me](https://leonardomaia.me)
+O endpoint MCP público está disponível em:
 
----
+```text
+https://azobnryexzyeqbgtowyc.supabase.co/functions/v1/minvest-free-tools
+```
 
-*Os projetos destacados são próprios e têm documentação pública nos repositórios vinculados.*
+## Privacidade e limites
+
+- A pesquisa de mercado pede consentimento explícito antes de enviar tema, região, público ou contexto de decisão à OpenAI.
+- Não envie dados pessoais, documentos privados, segredos ou informações empresariais confidenciais.
+- Os cálculos são estimativas educativas e não constituem aconselhamento financeiro.
+
+## Sobre este repositório
+
+Este é o marketplace público do plugin gratuito. Ele não contém a plataforma privada MInvest.
+
+Para relatar um problema ou sugerir melhoria, abra uma [issue](https://github.com/leonardomaia253/ferramentas/issues).
