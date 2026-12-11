@@ -63,6 +63,7 @@ Coleção aberta de skills e checklists de engenharia para frontend, backend, ba
 - Volup: [volup.com.br](https://volup.com.br/)
 - Volup AI: [volupai.com](https://volupai.com)
 - Site pessoal: [leonardomaia.me](https://leonardomaia.me)
+- Telefone / WhatsApp: [+55 11 99469-6963](https://wa.me/5511994696963)
 
 <div align="center">
 
