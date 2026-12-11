@@ -9,7 +9,6 @@
 Transformo decisões de negócio em produto e operação.
 
 [![GitHub](https://img.shields.io/badge/GitHub-leonardomaia253-111827?style=for-the-badge&logo=github)](https://github.com/leonardomaia253)
-[![Volup](https://img.shields.io/badge/Volup-volup.com.br-0f766e?style=for-the-badge)](https://volup.com.br/)
 [![Volup AI](https://img.shields.io/badge/Volup%20AI-volupai.com-2563eb?style=for-the-badge)](https://volupai.com)
 [![Site pessoal](https://img.shields.io/badge/Site-leonardomaia.me-7c3aed?style=for-the-badge)](https://leonardomaia.me)
 
@@ -64,7 +63,6 @@ Conheça empresas e projetos, seus problemas, teses e soluções.
 ## Contato
 
 - GitHub: [@leonardomaia253](https://github.com/leonardomaia253)
-- Volup: [volup.com.br](https://volup.com.br/)
 - Volup AI: [volupai.com](https://volupai.com)
 - Site pessoal: [leonardomaia.me](https://leonardomaia.me)
 - Telefone / WhatsApp: [+55 11 99469-6963](https://wa.me/5511994696963)
